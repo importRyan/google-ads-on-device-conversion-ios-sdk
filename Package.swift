@@ -1,4 +1,4 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.7
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 // Copyright 2024 Google LLC
@@ -35,7 +35,7 @@ let package = Package(
     .package(
       name: "nanopb",
       url: "https://github.com/importRyan/nanopb.git",
-      revision: "20639538b6e31f688a8cd9d18dd2d06a736cf1f0"
+      revision: "472eb01ad9e4108332bba93582e1871ebdda6308"
     ),
   ],
   targets: [
