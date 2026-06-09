@@ -19,7 +19,7 @@ import PackageDescription
 
 let package = Package(
   name: "GoogleAdsOnDeviceConversion",
-  platforms: [.iOS(.v12), .macOS(.v10_15), .tvOS(.v13), .watchOS(.v7)],
+  platforms: [.iOS(.v12), .macOS(.v10_15), .tvOS(.v13), .watchOS(.v9)],
   products: [
     .library(
       name: "GoogleAdsOnDeviceConversion",
@@ -29,13 +29,13 @@ let package = Package(
   dependencies: [
     .package(
       name: "GoogleUtilities",
-      url: "https://github.com/google/GoogleUtilities.git",
-      "8.1.0" ..< "9.0.0"
+      url: "https://github.com/importRyan/GoogleUtilities.git",
+      revision: "3607538cee5b2a20d8eec2dd1b6b3b946ce81128"
     ),
     .package(
       name: "nanopb",
-      url: "https://github.com/firebase/nanopb.git",
-      "2.30910.0" ..< "2.30911.0"
+      url: "https://github.com/importRyan/nanopb.git",
+      revision: "20639538b6e31f688a8cd9d18dd2d06a736cf1f0"
     ),
   ],
   targets: [
